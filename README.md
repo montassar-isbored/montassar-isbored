@@ -22,8 +22,8 @@ Thesis topic: [Privacy-friendly management of digital identities and consent](ht
 ---
 
 ### 📂 Key Projects & Repositories
-* **[Dynamic-Consent-using-DSLRS](https://github.com/montassar-isbored/ClinConNet-DSLRS)**: Integrates DSLRS in dynamic consent management
-* **[DSLRS-simple](https://github.com/montassar-isbored/DSLRS-simple)**: Algorithms and performance benchmarks for Deanonymizable Scoped Linkable Ring Signatures.
+* **[Blockchain-based-Dynamic-Consent-Management-using-DSLRS](https://github.com/montassar-isbored/ClinConNet-DSLRS)**: Integrates DSLRS in dynamic consent management
+* **[DSLRS](https://github.com/montassar-isbored/DSLRS-simple)**: Algorithms in python and performance benchmarks for Deanonymizable Scoped Linkable Ring Signatures.
 * **[ClinConNet-SSI-wallet](https://github.com/montassar-isbored/ClinConNet-SSI-wallet)**: SSI wallet browser extension for dynamic consent management based on the Veramo SDK.
 * **[ClinConNet-Portal](https://github.com/montassar-isbored/ClinConNet-Portal)**: Web portal interface for the ClinConNet dynamic consent platform.
 * **[Veramo-cloud-agent](https://github.com/montassar-isbored/Veramo-cloud-agent)**: Veramo-based cloud agent implementation for SSI wallet integration.
