@@ -1,5 +1,7 @@
 ### Hi there, I'm Montassar Bellah Naghmouchi 👋
 
+![](https://komarev.com/ghpvc/?username=montassar-isbored)
+
 PhD Candidate in Computer Science at **Télécom SudParis / Institut Polytechnique de Paris**, focusing on decentralized architectures, Self-Sovereign Identity (SSI), privacy-preserving cryptography, and dynamic consent management.
 
 ---
